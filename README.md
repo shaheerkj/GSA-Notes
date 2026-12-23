@@ -1,7 +1,5 @@
 # Global Secure Access: theory and lab
 
-Dec 22, 2026 · @Jamshaid
-
 Global Secure Access (GSA) is Microsoft’s Security Service Edge: a cloud checkpoint that user traffic passes through, where Entra ID decides what is allowed. It covers three kinds of traffic: Microsoft 365, private apps, and the open internet.
 
 ## The idea in one page
